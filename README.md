@@ -1,3 +1,11 @@
+# Elasticsearch 9.x
+
+This repository is designed specifically for **Elasticsearch 9.x**.
+
+Please ensure that you are using an Elasticsearch **9.x** environment before running the script. Compatibility with other versions has not been tested.
+
+---
+
 # 🚀 Usage
 
 
@@ -75,6 +83,16 @@ If you encounter any issues, errors, or unexpected behavior, feel free to open a
 
 
 # 🇮🇷 فارسی
+
+# Elasticsearch 9.x
+
+این Repository به طور اختصاصی برای **Elasticsearch 9.x** طراحی شده است.
+
+لطفاً قبل از اجرای اسکریپت، اطمینان حاصل کنید که از نسخه **9.x** Elasticsearch استفاده می‌کنید. سازگاری با سایر نسخه‌ها بررسی نشده است.
+
+---
+
+# 🚀 نحوه استفاده
 
 
 
